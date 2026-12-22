@@ -51,7 +51,8 @@ KBO 타격 기록과 다음 시즌 연봉을 결합하고 DuckDB에서 중복·�
 - **FA와 유사한 비FA 다년계약 선수도 FA로 분류**하여 분석
 
 ---
-![Model1](pdf_image/4.png)
+![Model1](../ppt_3.png)
+![Model1](../ppt_4.png)
 
 ## 🤖 디자인 설계 (사용한 모델 및 튜닝 방식)
 
