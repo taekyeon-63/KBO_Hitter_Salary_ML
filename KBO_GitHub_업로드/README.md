@@ -21,8 +21,6 @@ KBO 타격 기록과 다음 시즌 연봉을 결합하고 DuckDB에서 중복·�
 
 ---
 
-![Overview](ppt_2.png)
-
 
 ## 📂 데이터 개요
 
@@ -33,7 +31,7 @@ KBO 타격 기록과 다음 시즌 연봉을 결합하고 DuckDB에서 중복·�
 ---
 
 
-![Overview](pdf_image/3.png)
+![Overview](../ppt_2.png)
 
 ## 🎯 프로젝트 목표 및 기대 효과
 
